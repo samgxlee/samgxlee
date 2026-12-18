@@ -8,7 +8,7 @@ My background is in business development, customer service and healthcare admini
 
 ## What I’m working on
 
-- **[Yapp](https://github.com/samgxlee/yapp)** — I’m building an app to help people understand what they’re capable of, explore their career options and connect with employers who might otherwise overlook them. [Yapp journal](https://github.com/samgxlee/yapp/blob/main/JOURNAL.md)
+- **Yapp** — I’m learning how to build an app by turning the way I search and apply for jobs into my own personal recruitment consultant.
 - **[Trading Tools](https://github.com/samgxlee/session-atlas)** — building indicators for MetaTrader 5, with the longer-term aim of automating a trading strategy. [Session Atlas journal](https://github.com/samgxlee/session-atlas/blob/main/JOURNAL.md)
 - **[samgxlee.com](https://samgxlee.vercel.app/)** — a place to share my work and write about what I’m learning.
 - **[PoyPoy 3](https://samgxlee.vercel.app/projects/poypoy-3)** — I’m building a game for up to four people to play on one screen, inspired by a game I loved growing up.
