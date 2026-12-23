@@ -1,8 +1,8 @@
 # Hi, I'm Samuel
 
-I'm teaching myself how to build software by building it.
+I'm teaching myself how to develop software.
 
-I started using Codex to try out ideas for an app. I soon realised I could get things working without really understanding how they worked.
+After using Codex to experiment with different ideas, I realised I was building things without necessarily understanding how they worked. I'm now learning the fundamentals and applying them as I go.
 
 ## What I'm working on
 
